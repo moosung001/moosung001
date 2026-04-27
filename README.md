@@ -6,8 +6,9 @@ My recent work focuses on modeling power-grid dynamics using swing equations and
 
 ## Interests
 - Power system dynamics
+- Nonlinear dynamics
 - Swing equation modeling
-- Frequency stability
+- Kuramoto model
 - Synchronization in complex networks
 - Scientific computing and simulation
 
