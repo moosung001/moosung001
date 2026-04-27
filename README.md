@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Moosung Kim
 
-<!--
-**moosung001/moosung001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am interested in power systems, nonlinear dynamics, and network science.
 
-Here are some ideas to get you started:
+My recent work focuses on modeling power-grid dynamics using swing equations and network-based approaches. I am particularly interested in frequency stability, synchronization, and disturbance propagation in realistic power-system networks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Power system dynamics
+- Swing equation modeling
+- Frequency stability
+- Synchronization in complex networks
+- Scientific computing and simulation
+
+## Current work
+- Power-grid simulation based on the Korean power system
+- Disturbance analysis using nonlinear swing-equation models
+- Visualization and interpretation of transient frequency responses
+
+## Tools
+- Python
+
+## Notes
+This GitHub is used to organize research projects, simulation codes, and related documents.
