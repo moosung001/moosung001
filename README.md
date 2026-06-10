@@ -2,7 +2,7 @@
 
 I am interested in power systems, nonlinear dynamics, and network science.
 
-My recent work focuses on modeling power-grid dynamics using swing equations and network-based approaches. I am particularly interested in frequency stability, synchronization, and disturbance propagation in realistic power-system networks.
+My recent work focuses on modeling power-grid dynamics using swing equations and network-based approaches. I am particularly interested in frequency stability, synchronization, and disturbance propagation in power-system networks.
 
 ## Interests
 - Power system dynamics
