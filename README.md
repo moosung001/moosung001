@@ -19,6 +19,7 @@ My recent work focuses on modeling power-grid dynamics using swing equations and
 
 ## Tools
 - Python
+- Matlab
 
 ## Notes
 This GitHub is used to organize research projects, simulation codes, and related documents.
